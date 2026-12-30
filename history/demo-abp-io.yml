@@ -1,7 +1,7 @@
 url: https://demo.abp.io/health-status
-status: down
-code: 503
-responseTime: 432
-lastUpdated: 2026-12-30T17:25:54.340Z
+status: up
+code: 200
+responseTime: 730
+lastUpdated: 2026-12-30T22:51:00.588Z
 startTime: 2024-07-30T14:48:37.334Z
 generator: Upptime <https://github.com/upptime/upptime>
